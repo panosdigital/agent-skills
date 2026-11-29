@@ -6,7 +6,7 @@ Reusable skills by [Panos Spiliotis](https://github.com/panosdigital).
 
 | Skill | Purpose |
 | --- | --- |
-| [Engineering Communication](skills/engineering-communication/) | Explain engineering work with the behaviour and outcome first, preserving evidence, uncertainty, and requested detail. |
+| <img src="skills/engineering-communication/assets/icon.png" width="20" height="20" alt="" align="absmiddle" />&nbsp;[Engineering&nbsp;Communication](skills/engineering-communication/) | Explain engineering work with the behaviour and outcome first, preserving evidence, uncertainty, and requested detail. |
 
 Each skill's folder has a README with usage, examples, and evaluation cases.
 
@@ -66,6 +66,7 @@ skills/engineering-communication/
   README.md
   LICENSE.txt
   agents/openai.yaml
+  assets/icon.png
 evals/engineering-communication.md
 evals/fixtures/
 evals/verify_fixtures.py

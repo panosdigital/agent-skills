@@ -1,3 +1,5 @@
+<img src="assets/icon.png" width="72" height="72" alt="Engineering Communication icon" />
+
 # Engineering Communication
 
 Coding agents often explain their work by listing files, functions, and commands. This skill helps them explain what happened and why it matters before introducing implementation details.
@@ -30,7 +32,7 @@ npx skills add panosdigital/agent-skills --skill engineering-communication
 
 See the [repository README](../../README.md#install) for other installation options.
 
-The skill contains Markdown instructions and optional OpenAI display metadata, with no executable helpers, required MCP servers, API keys, services, or runtime dependencies.
+The skill contains Markdown instructions and optional OpenAI display metadata and icon, with no executable helpers, required MCP servers, API keys, services, or runtime dependencies.
 
 ## Use
 

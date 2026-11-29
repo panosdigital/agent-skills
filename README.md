@@ -46,9 +46,17 @@ Install every skill in this repository as one plugin:
 
 This works in one step on Claude Code 2.1.275 or later.
 
+### Gemini CLI extension
+
+Install the collection as a Gemini CLI extension:
+
+```sh
+gemini extensions install https://github.com/panosdigital/agent-skills
+```
+
 ## Compatibility
 
-The skills follow the [Agent Skills specification](https://agentskills.io/specification). They work with any agent that supports the Agent Skills format, including Claude Code and Codex. Loading and invocation behavior depends on the host.
+The skills follow the [Agent Skills specification](https://agentskills.io/specification). They work with any agent that supports the Agent Skills format, including Claude Code, Codex, Cursor, Gemini CLI, and Antigravity. Loading and invocation behavior depends on the host.
 
 ## Repository layout
 
@@ -61,14 +69,17 @@ skills/engineering-communication/
 evals/engineering-communication.md
 evals/fixtures/
 evals/verify_fixtures.py
+assets/icon.png
 plugin.json
 .claude-plugin/plugin.json
 .claude-plugin/marketplace.json
 .claude-plugin/icon.png
 .codex-plugin/plugin.json
+.cursor-plugin/plugin.json
+gemini-extension.json
 ```
 
-Each skill gets its own folder under `skills/` and its own evaluation file under `evals/`. Users can select individual skills with the Skills CLI. The optional plugin manifests package this repository's collection as **Panos Digital Skills** without duplicating the skill files. `.claude-plugin/marketplace.json` makes this repository a Claude Code marketplace that users can install from directly; it is not a listing in any public catalog.
+Each skill gets its own folder under `skills/` and its own evaluation file under `evals/`. Users can select individual skills with the Skills CLI. The optional plugin and extension manifests (`plugin.json`, `.claude-plugin/plugin.json`, `.codex-plugin/plugin.json`, `.cursor-plugin/plugin.json`, and `gemini-extension.json`) package this repository's collection as **Panos Digital Skills** without duplicating the skill files. `.claude-plugin/marketplace.json` makes this repository a Claude Code marketplace that users can install from directly; these manifests do not by themselves establish a listing in any public catalog.
 
 ## License
 

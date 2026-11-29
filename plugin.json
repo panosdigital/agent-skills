@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "agent-skills",
   "version": "0.2.0",
-  "description": "Skills by Panos Spiliotis for clear engineering communication and reusable agent workflows.",
+  "description": "Skills by Panos Spiliotis for software engineering, agentic development, design engineering and more.",
   "author": {
     "name": "Panos Spiliotis",
     "url": "https://github.com/panosdigital"
@@ -14,7 +14,9 @@
     "engineering",
     "communication",
     "code-review",
-    "agent-skills"
+    "agent-skills",
+    "design",
+    "software-development"
   ],
   "extensions": {
     "com.openai": {
@@ -26,6 +28,8 @@
         "category": "Productivity",
         "capabilities": [],
         "websiteURL": "https://github.com/panosdigital/agent-skills",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png",
         "defaultPrompt": [
           "Use engineering-communication to explain this change, leading with its behaviour and preserving verification details."
         ]

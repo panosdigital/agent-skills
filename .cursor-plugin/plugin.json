@@ -1,0 +1,23 @@
+{
+  "name": "agent-skills",
+  "displayName": "Panos Digital Skills",
+  "version": "0.2.0",
+  "description": "Skills by Panos Spiliotis for software engineering, agentic development, design engineering and more.",
+  "author": {
+    "name": "Panos Spiliotis",
+    "url": "https://github.com/panosdigital"
+  },
+  "homepage": "https://github.com/panosdigital/agent-skills",
+  "repository": "https://github.com/panosdigital/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "engineering",
+    "communication",
+    "code-review",
+    "agent-skills",
+    "design",
+    "software-development"
+  ],
+  "logo": "assets/icon.png",
+  "skills": "skills/"
+}

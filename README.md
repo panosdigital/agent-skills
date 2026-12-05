@@ -1,3 +1,5 @@
+<img src="assets/icon.png" width="72" height="72" alt="Agent Skills icon" />
+
 # Agent Skills
 
 Reusable skills by [Panos Spiliotis](https://github.com/panosdigital).

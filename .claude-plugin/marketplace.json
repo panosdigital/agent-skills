@@ -7,7 +7,7 @@
   },
   "plugins": [
     {
-      "name": "agent-skills",
+      "name": "panos-digital-skills",
       "source": "./",
       "description": "Skills by Panos Spiliotis focused mainly on agentic design, software engineering, agentic architecture and design engineering."
     }

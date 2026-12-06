@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
-  "name": "agent-skills",
-  "version": "0.3.2",
+  "name": "panos-digital-skills",
+  "version": "0.3.3",
   "description": "Skills by Panos Spiliotis for software engineering, agentic development, design engineering and more.",
   "author": {
     "name": "Panos Spiliotis",

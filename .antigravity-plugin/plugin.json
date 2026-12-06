@@ -1,8 +1,8 @@
 {
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
-  "name": "agent-skills",
+  "name": "panos-digital-skills",
   "displayName": "Panos Digital Skills",
-  "version": "0.3.2",
+  "version": "0.3.3",
   "description": "Skills by Panos Spiliotis for software engineering, agentic development, design engineering and more.",
   "logo": "assets/icon.png",
   "suggestedPrompts": [

@@ -1,4 +1,4 @@
-<img src="assets/icon.png" width="72" height="72" alt="Engineering Communication icon" />
+![Engineering Communication icon](assets/readme-icon.png)
 
 # Engineering Communication
 

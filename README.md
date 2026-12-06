@@ -1,6 +1,6 @@
-<img src="assets/icon.png" width="72" height="72" alt="Agent Skills icon" />
+![Panos Digital Skills icon](assets/readme-icon.png)
 
-# Agent Skills
+# Panos Digital Skills
 
 Reusable skills by [Panos Spiliotis](https://github.com/panosdigital).
 
@@ -8,7 +8,7 @@ Reusable skills by [Panos Spiliotis](https://github.com/panosdigital).
 
 | Skill | Purpose |
 | --- | --- |
-| <img src="skills/engineering-communication/assets/icon.png" width="20" height="20" alt="" align="absmiddle" />&nbsp;[Engineering&nbsp;Communication](skills/engineering-communication/) | Explain engineering work with the behaviour and outcome first, preserving evidence, uncertainty, and requested detail. |
+| ![Engineering Communication icon](assets/engineering-communication-icon.png) [Engineering Communication](skills/engineering-communication/) | Explain engineering work with the behaviour and outcome first, preserving evidence, uncertainty, and requested detail. |
 
 Each skill's folder has a README with usage, examples, and evaluation cases.
 
@@ -43,7 +43,7 @@ You can also download the repository and copy a folder from `skills/` into your 
 Install every skill in this repository as one plugin:
 
 ```text
-/plugin install agent-skills --marketplace panosdigital/agent-skills
+/plugin install panos-digital-skills --marketplace panosdigital/agent-skills
 ```
 
 This works in one step on Claude Code 2.1.275 or later.
@@ -68,13 +68,13 @@ skills/engineering-communication/
   README.md
   LICENSE.txt
   agents/openai.yaml
-  assets/icon.png
+  assets/
 evals/engineering-communication.md
-assets/icon.png
+assets/
+CONTRIBUTING.md
 plugin.json
 .claude-plugin/plugin.json
 .claude-plugin/marketplace.json
-.claude-plugin/icon.png
 .codex-plugin/plugin.json
 .cursor-plugin/plugin.json
 .antigravity-plugin/plugin.json

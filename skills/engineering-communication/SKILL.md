@@ -4,7 +4,7 @@ description: Explain engineering work to experienced human developers with conci
 license: MIT
 metadata:
   author: panosdigital
-  version: "0.3.1"
+  version: "0.3.2"
 ---
 
 # Engineering Communication

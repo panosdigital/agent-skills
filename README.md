@@ -79,10 +79,11 @@ plugin.json
 .claude-plugin/icon.png
 .codex-plugin/plugin.json
 .cursor-plugin/plugin.json
+.antigravity-plugin/plugin.json
 gemini-extension.json
 ```
 
-Each skill gets its own folder under `skills/` and its own evaluation file under `evals/`. Users can select individual skills with the Skills CLI. The optional plugin and extension manifests (`plugin.json`, `.claude-plugin/plugin.json`, `.codex-plugin/plugin.json`, `.cursor-plugin/plugin.json`, and `gemini-extension.json`) package this repository's collection as **Panos Digital Skills** without duplicating the skill files. `.claude-plugin/marketplace.json` makes this repository a Claude Code marketplace that users can install from directly; these manifests do not by themselves establish a listing in any public catalog.
+Each skill gets its own folder under `skills/` and its own evaluation file under `evals/`. Users can select individual skills with the Skills CLI. The optional plugin and extension manifests (`plugin.json`, `.claude-plugin/plugin.json`, `.codex-plugin/plugin.json`, `.cursor-plugin/plugin.json`, `.antigravity-plugin/plugin.json`, and `gemini-extension.json`) package this repository's collection as **Panos Digital Skills** without duplicating the skill files. `.claude-plugin/marketplace.json` makes this repository a Claude Code marketplace that users can install from directly; these manifests do not by themselves establish a listing in any public catalog.
 
 ## License
 

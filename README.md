@@ -70,8 +70,6 @@ skills/engineering-communication/
   agents/openai.yaml
   assets/icon.png
 evals/engineering-communication.md
-evals/fixtures/
-evals/verify_fixtures.py
 assets/icon.png
 plugin.json
 .claude-plugin/plugin.json

@@ -20,7 +20,7 @@
   "skills": "./skills/",
   "interface": {
     "displayName": "Panos Digital Skills",
-    "shortDescription": "Clear, behaviour-first engineering communication.",
+    "shortDescription": "Easier to read AI responses.",
     "longDescription": "Reusable skills by Panos Spiliotis. The first skill helps coding agents explain diagnoses, architecture, reviews, plans, progress, and handoffs without losing evidence or requested detail. Instructions only: no bundled scripts, services, or account connections.",
     "developerName": "Panos Spiliotis",
     "category": "Productivity",
